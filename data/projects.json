@@ -1,0 +1,39 @@
+{
+  "sectionKicker": "Collected specimens",
+  "sectionTitle": "Specimens",
+  "specimens": [
+    {
+      "name": "quiver",
+      "description": "Open-source query profiler for Postgres that renders plans as interactive flame charts. 3.4k GitHub stars, used at 40+ companies.",
+      "tags": ["Rust", "WASM", "D3"],
+      "links": [
+        { "label": "SITE", "url": "https://quiver.dev" },
+        { "label": "SOURCE", "url": "https://github.com/mayaokonkwo/quiver" }
+      ]
+    },
+    {
+      "name": "tidepool",
+      "description": "Local-first habit tracker with end-to-end encrypted sync. Featured in the App Defaults directory.",
+      "tags": ["TypeScript", "CRDTs", "SQLite"],
+      "links": [
+        { "label": "SOURCE", "url": "https://github.com/mayaokonkwo/tidepool" }
+      ]
+    },
+    {
+      "name": "signal-lost",
+      "description": "Generative-art homage to dead radio stations; plotted on a pen plotter and exhibited at Gray Area SF.",
+      "tags": ["p5.js", "Processing"],
+      "links": [
+        { "label": "SITE", "url": "https://signal-lost.art" }
+      ]
+    },
+    {
+      "name": "checkout-perf-playbook",
+      "description": "A practical guide to sub-second checkout flows, drawn from the Loomwork rebuild. 18k readers.",
+      "tags": ["Writing", "Performance"],
+      "links": [
+        { "label": "SITE", "url": "https://okonkwo.dev/checkout-playbook" }
+      ]
+    }
+  ]
+}

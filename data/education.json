@@ -1,0 +1,19 @@
+{
+  "sectionKicker": "Shelter & supply",
+  "sectionTitle": "Base camps",
+  "camps": [
+    {
+      "institution": "Carnegie Mellon University",
+      "degree": "B.S. Computer Science",
+      "field": "Computer Science, HCI minor",
+      "period": "2013 — 2017",
+      "note": "GPA 3.8"
+    }
+  ],
+  "certifications": {
+    "title": "Permits & certifications",
+    "items": [
+      "AWS Solutions Architect Associate — AWS, 2023"
+    ]
+  }
+}

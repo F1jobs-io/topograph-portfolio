@@ -1,0 +1,16 @@
+{
+  "sectionKicker": "Transmission",
+  "sectionTitle": "Radio in",
+  "pitch": "The expedition is always scouting the next ridge. For roles, collaborations, or a good trail recommendation — open a channel below.",
+  "frequencyLabel": "TX · PRIMARY CHANNEL",
+  "email": "maya@okonkwo.dev",
+  "location": "San Francisco, CA",
+  "channels": [
+    { "label": "EMAIL", "value": "maya@okonkwo.dev", "url": "mailto:maya@okonkwo.dev" },
+    { "label": "GITHUB", "value": "github.com/mayaokonkwo", "url": "https://github.com/mayaokonkwo" },
+    { "label": "LINKEDIN", "value": "linkedin.com/in/mayaokonkwo", "url": "https://linkedin.com/in/mayaokonkwo" },
+    { "label": "WEBSITE", "value": "okonkwo.dev", "url": "https://okonkwo.dev" },
+    { "label": "PHONE", "value": "+1 415 555 0164", "url": "tel:+14155550164" }
+  ],
+  "cta": { "text": "Send transmission", "href": "mailto:maya@okonkwo.dev" }
+}

@@ -1,0 +1,14 @@
+{
+  "brand": {
+    "name": "Maya Okonkwo",
+    "initials": "MO"
+  },
+  "menuItems": [
+    { "text": "Brief", "href": "#brief" },
+    { "text": "Route", "href": "#route" },
+    { "text": "Specimens", "href": "#specimens" },
+    { "text": "Legend", "href": "#legend" },
+    { "text": "Base camps", "href": "#camps" },
+    { "text": "Radio in", "href": "#contact" }
+  ]
+}

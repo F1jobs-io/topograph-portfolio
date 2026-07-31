@@ -1,0 +1,16 @@
+{
+  "coordinates": "37.77° N · 122.42° W — SAN FRANCISCO, CA",
+  "name": "Maya Okonkwo",
+  "expeditionLabel": "Expedition:",
+  "title": "Senior Product Engineer",
+  "journal": "Product engineer with eight years shipping data-heavy web products end to end — from prototype to platform. I care about fast interfaces, honest metrics, and teams that ship weekly. Most recently I led the checkout rebuild at Loomwork, cutting p95 latency 42% while the team doubled conversion on mobile.",
+  "cta": {
+    "primary": { "text": "Follow the route", "href": "#route" },
+    "secondary": { "text": "Radio in", "href": "#contact" }
+  },
+  "readouts": [
+    { "label": "SURVEYING SINCE", "value": "2017" },
+    { "label": "WAYPOINTS", "value": "03" },
+    { "label": "SPECIMENS", "value": "04" }
+  ]
+}

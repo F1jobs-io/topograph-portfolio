@@ -1,0 +1,26 @@
+{
+  "sectionKicker": "Map key",
+  "sectionTitle": "Legend",
+  "groups": [
+    {
+      "symbol": "peak",
+      "name": "Programming languages",
+      "items": ["TypeScript", "Python", "SQL", "Rust"]
+    },
+    {
+      "symbol": "forest",
+      "name": "Frameworks & libraries",
+      "items": ["React", "Node.js", "Next.js", "Tailwind"]
+    },
+    {
+      "symbol": "cairn",
+      "name": "Tools & platforms",
+      "items": ["Postgres", "Redis", "AWS", "Terraform", "Figma"]
+    },
+    {
+      "symbol": "river",
+      "name": "Field techniques",
+      "items": ["System design", "Performance profiling", "Experiment design", "CRDTs"]
+    }
+  ]
+}

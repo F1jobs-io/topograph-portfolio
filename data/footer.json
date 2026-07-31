@@ -1,0 +1,14 @@
+{
+  "signoff": "Surveyed & drafted by Maya Okonkwo",
+  "copyright": "© 2026 Maya Okonkwo. All routes logged.",
+  "links": [
+    { "text": "LinkedIn", "url": "https://linkedin.com/in/mayaokonkwo" },
+    { "text": "GitHub", "url": "https://github.com/mayaokonkwo" },
+    { "text": "Email", "url": "mailto:maya@okonkwo.dev" }
+  ],
+  "scale": {
+    "start": "2017",
+    "end": "NOW",
+    "label": "SCALE OF SURVEY"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sectionKicker": "Field records",
+  "sectionTitle": "The route",
+  "waypoints": [
+    {
+      "period": "2022 — NOW",
+      "role": "Senior Product Engineer",
+      "company": "Loomwork",
+      "location": "San Francisco, CA",
+      "description": "Lead engineer for the payments and checkout surface serving 2.1M weekly buyers.",
+      "notes": [
+        "Rebuilt checkout as a streaming, resumable flow — p95 latency down 42%, mobile conversion up 2.1x",
+        "Designed the internal feature-flag and experiment platform used by 14 product teams",
+        "Mentor four engineers; run the frontend architecture guild"
+      ],
+      "kit": ["TypeScript", "React", "Node.js", "Postgres", "Stripe"]
+    },
+    {
+      "period": "2019 — 2022",
+      "role": "Product Engineer",
+      "company": "Fieldnote",
+      "location": "Remote",
+      "description": "Second engineering hire. Built the collaborative editor and offline sync engine.",
+      "notes": [
+        "Shipped the CRDT-based sync engine powering offline-first editing for 300k users",
+        "Owned mobile web performance: cold start cut from 4.1s to 1.2s",
+        "Interviewed and onboarded the first eight engineers"
+      ],
+      "kit": ["TypeScript", "CRDTs", "IndexedDB", "WebSockets"]
+    },
+    {
+      "period": "2017 — 2019",
+      "role": "Software Engineer",
+      "company": "Bright Analytics",
+      "location": "New York, NY",
+      "description": "Built dashboard and query tooling for enterprise analytics customers.",
+      "notes": [
+        "Built the visual query builder that became the company's most-used feature",
+        "Cut dashboard render time 6x with incremental data windowing"
+      ],
+      "kit": ["JavaScript", "D3", "Python", "Redshift"]
+    }
+  ]
+}

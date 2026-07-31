@@ -1,0 +1,14 @@
+{
+  "sectionKicker": "Field brief",
+  "sectionTitle": "Survey brief",
+  "content": [
+    "Product engineer with eight years shipping data-heavy web products end to end — from prototype to platform. I care about fast interfaces, honest metrics, and teams that ship weekly.",
+    "Most recently I led the checkout rebuild at Loomwork, cutting p95 latency 42% while the team doubled conversion on mobile."
+  ],
+  "facts": [
+    { "label": "BASE", "value": "San Francisco, CA" },
+    { "label": "CURRENT POST", "value": "Senior Product Engineer, Loomwork" },
+    { "label": "SURVEYING SINCE", "value": "2017" },
+    { "label": "FIELD KIT", "value": "TypeScript · Python · SQL" }
+  ]
+}
